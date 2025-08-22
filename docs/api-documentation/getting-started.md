@@ -1,1 +1,9 @@
-# API Documentation
+# Getting Started
+
+## Authentication
+
+
+## Request Parameters
+
+
+## Methods

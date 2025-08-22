@@ -27,11 +27,36 @@ const sidebars = {
       id: 'intro',
     }
   ],
-  toolingSidebar: [
-    'docs-tooling/intro',
+  portfolioSidebar: [
+   'docs-tooling/intro',
     {
       type: 'category',
-      label: 'Tutorial',
+      label: 'Documentation Tooling',
+      items: ['docs-tooling/intro'],
+    },
+    {
+      type: 'category',
+      label: 'API Documentation and OpenAPI',
+      items: ['api-documentation/getting-started'],
+    },
+    {
+      type: 'category',
+      label: 'Automation and Workflow',
+      items: ['tutorial-basics/create-a-document'],
+    },
+    {
+      type: 'category',
+      label: 'AI for Documentation',
+      items: ['tutorial-basics/create-a-document'],
+    },
+    {
+      type: 'category',
+      label: 'DevOps and Cloud Docs',
+      items: ['tutorial-basics/create-a-document'],
+    },
+    {
+      type: 'category',
+      label: 'Web3 Documentation',
       items: ['tutorial-basics/create-a-document'],
     },
   ],
@@ -44,8 +69,8 @@ const sidebars = {
       items: ['tutorial-basics/create-a-document'],
     },
   ],
-  
-  
+
+
 };
 
 export default sidebars;

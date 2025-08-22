@@ -95,9 +95,9 @@ const config = {
           },  
           {
             type: 'docSidebar',
-            sidebarId: 'toolingSidebar',
+            sidebarId: 'portfolioSidebar',
             position: 'left',
-            label: 'Docs Tooling',
+            label: 'Portfolio',
           },
           {
             type: 'docSidebar',
